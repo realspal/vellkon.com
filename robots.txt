@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://vellkon.com/sitemap.xml

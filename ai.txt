@@ -1,0 +1,14 @@
+# Vellkon Industries — AI-readable public content
+Website: https://vellkon.com/
+Company: Vellkon Industries
+Contact: info@vellkon.com
+
+Public company and product information can be referenced and summarised with attribution to the official source. This file is an informational reference, not a standard crawler-control mechanism or a grant of a blanket AI training, reproduction or third-party trademark licence. Consult robots.txt for crawler access rules.
+
+Company and product index: https://vellkon.com/llms.txt
+Extended product reference: https://vellkon.com/llms-full.txt
+Product brochure: https://vellkon.com/docs/Vellkon-Product-Brochure-ILSE.pdf
+Sitemap: https://vellkon.com/sitemap.xml
+Crawler rules: https://vellkon.com/robots.txt
+
+Verify product-specific compliance, test reports, availability and commercial terms directly with Vellkon.
